@@ -2,7 +2,10 @@
 
 Ejemplos del nuevo vídeo de cabecera de la ficha de producto de App Store: formato 21:9, 3840×1646, bucle continuo de 6 a 12 segundos, sin sonido.
 
-**Verlos en el navegador: https://roccacode.github.io/app-store-header-videos/**
+Verlos en el navegador, una página por app:
+
+- OFF: https://roccacode.github.io/app-store-header-videos/off/
+- Neto: https://roccacode.github.io/app-store-header-videos/neto/
 
 Cada app tiene varios estilos. Los enlaces de abajo descargan el vídeo en 4K.
 
